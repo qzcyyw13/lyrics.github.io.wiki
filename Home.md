@@ -1,1 +1,2 @@
-Welcome to the lyrics.github.io wiki!
+这里是音无的公开歌词库！
+具体请看歌词检索
