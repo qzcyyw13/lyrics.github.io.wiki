@@ -1,0 +1,1 @@
+[歌词索引](https://github.com/qzcyyw13/lyrics.github.io/wiki/%E6%AD%8C%E8%AF%8D%E7%B4%A2%E5%BC%95)
