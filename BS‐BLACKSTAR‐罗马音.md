@@ -9,26 +9,27 @@ tenngoku nannde tada no uwasa DingDong
 You， Dance off， Kiss off， Go，off
 Get down with your bad self.
 
-夢？なにそれうまいの
-愛？思い込みだろ
-希望？自由？
-天国にくれてしまえ
+yume nani sore umai no
+ai omoi komi daro
+kobou jiyuu
+tennkoku ni kure te shima e
 
-負け犬と笑えよ
-無防備な喉笛
-守るすべも持たぬbig jerks
-声をあげろ Falling Star
-ぶちのめせよ Shooting Star
+make inu to warae yo
+muboubi na nodobue
+mamoru subemo motame big jerks
+koe wo agero Falling Star
+buchi no me se yo Shooting Star
 No wish， BLACKSTAR
-いま撃ち抜け明けない夜を
+ima uchi nuke ake nai yoru wo
 
-がんじがらめの鉄格子
-暗がりは重く音もない
-ここが地獄なら上等だtic-tok
+kannji karameno tegoushi
+kura gari ha omo ku oto mo nai
+kokoga jigoku nara jyoutou da tic-tok
 
-目を閉じて耳をふさげ
-つきあう道理なんてないぜ
+mewo tojite mimiwo busage
+tsuki au touri nannte nai ze
 イカれたざれ言踏みにじれ
+ika reta zare 
 
 You， Dance off， Kiss off， Go，off
 Get down with your bad self.
